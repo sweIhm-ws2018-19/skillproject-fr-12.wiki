@@ -30,4 +30,4 @@ Da die Methodenaufrufe im Sequenzdiagramm nicht unterschtrichen sind, folgt dara
 ![Aufgabe8](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%208/Blatt2_Aufgabe8.png)
 
 ## Aufgabe 9
-![Aufgabe9](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%209/Blatt2_Aufgabe9.png)
+![Aufgabe9](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%209/Blatt2_Aufgabe9.PNG)
