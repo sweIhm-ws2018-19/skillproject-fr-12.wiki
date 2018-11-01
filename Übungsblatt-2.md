@@ -16,7 +16,7 @@ Aufgaben 2 und 5 nicht bearbeitet -> Touristikgruppe!
 ![Aufgabe3](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%203/Blatt2_Aufgabe3.png)
 
 ## Aufgabe 4
-![Aufgabe4](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/%C3%9Cbungsblatt%202/Aufgabe%204/AB2_AG_4.PNG)
+![Aufgabe4](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%204/Blatt2_Aufgabe4.png)
 
 ## Aufgabe 6
 ![Aufgabe6](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%206/Blatt2_Aufgabe6.png)
@@ -30,4 +30,4 @@ Da die Methodenaufrufe im Sequenzdiagramm nicht unterschtrichen sind, folgt dara
 ![Aufgabe8](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%208/Blatt2_Aufgabe8.png)
 
 ## Aufgabe 9
-![Aufgabe9](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/%C3%9Cbungsblatt%202/Aufgabe%209/AB_2_AG_9.PNG)
+![Aufgabe9](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%209/Blatt2_Aufgabe9.png)
