@@ -22,6 +22,8 @@
 ## Aufgabe 7
 ![Aufgabe7](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%207/Blatt2_Aufgabe7.png)
 
+Da die Methodenaufrufe im Sequenzdiagramm nicht unterschtrichen sind, folgt daraus das diese nicht Statisch sind und sommit die jeweils aufrufende Klasse eine referenz auf das aufgerufene Objekt haben muss. Die Sichtbarkeit dieser ist aus dem Sequenzdiagramm nicht ersichtlich und wurde deshalb weggelassen.
+
 ## Aufgabe 8
 ![Aufgabe8](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%208/Blatt2_Aufgabe8.png)
 
