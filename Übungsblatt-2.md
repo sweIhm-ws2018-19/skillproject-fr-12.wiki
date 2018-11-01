@@ -7,6 +7,8 @@
 * [Aufgabe 8](#Aufgabe-8)  
 * [Aufgabe 9](#Aufgabe-9)  
 
+Aufgaben 2 und 5 nicht bearbeitet -> Touristikgruppe!
+
 ## Aufgabe 1
 ![Aufgabe1](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-12/master/UML/Übungsblatt%202/Aufgabe%201/Blatt2_Aufgabe1.png)
 
