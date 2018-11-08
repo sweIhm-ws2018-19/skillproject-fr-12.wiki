@@ -1,6 +1,10 @@
-Welcome to the skillproject-fr-12 wiki!
+Willkommen im Wiki des Projektes: SoupIT.
 
-### Inhaltsverzeichnis:
+FK 07: Philipp Eschrich, Sebastian Hausler, Nicolas Koller
+FK 14: Evelyn, Amadeus, Sarah
 
-[[Aufgabenblätter]]  
-[[SoupIT]]
+---
+
+## Systemidee
+
+//systemidee beschreiben
