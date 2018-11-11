@@ -8,7 +8,7 @@ FK 14: Evelyn, Amadeus, Sarah
 ## Inhalt:
 1. [Systemidee](#Systemidee)
 2. [Prototyp](#Prototyp)
-3. [Anwendungsfalldiagramm](#Prototyp)
+3. [Anwendungsfalldiagramm](#Anwendungsfalldiagramm)
 
 ---
 
