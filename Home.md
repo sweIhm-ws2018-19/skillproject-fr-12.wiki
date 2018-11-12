@@ -1,4 +1,4 @@
-Willkommen im Wiki des Projektes: SoupIT.
+Willkommen im Wiki des Projektes: Soup-IT.
 
 FK 07: Philipp Eschrich, Sebastian Hausler, Nicolas Koller  
 FK 14: Evelyn, Amadeus, Sarah
