@@ -18,7 +18,7 @@ FK 14: Evelyn, Amadeus, Sarah
 
 
 ## Prototyp
-
+//Prototyp von getstoryline
 
 ## Anwendungsfalldiagramm
 
