@@ -14,12 +14,12 @@ FK 14: Evelyn, Amadeus, Sarah
 
 ## Systemidee
 
-Das ist Soup-IT.
-Hier kann man Suppen kochen.
-Sag einfach deine Zutaten.
-Dann werden dir passende Rezepte vorgeschlagen.
-Die Anleitung wird Schritt für Schritt vorgelesen.
-
+Das ist Soup-IT.  
+Hier kann man Suppen kochen.  
+Sag einfach deine Zutaten.  
+Dann werden dir passende Rezepte vorgeschlagen.  
+Die Anleitung wird Schritt für Schritt vorgelesen.  
+  
 Es gibt noch ein paar weitere geile Features:
 - Fehlende Zutaten zu Einkaufsliste hinzufügen
 - den Kochvorgang unterbrechen und später fortsetzen
