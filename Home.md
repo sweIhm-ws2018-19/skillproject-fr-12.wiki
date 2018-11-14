@@ -9,6 +9,7 @@ FK 14: Evelyn, Amadeus, Sarah
 1. [Systemidee](#Systemidee)
 2. [Prototyp](#Prototyp)
 3. [Anwendungsfalldiagramm](#Anwendungsfalldiagramm)
+4. [Anwendungsfallbeschreibungen](#Anwendungsfallbeschreibungen)
 
 ---
 
@@ -32,5 +33,7 @@ Es gibt noch ein paar weitere geile Features:
 [Prototyp bei getstoryline](https://getstoryline.com/shared/projects/c54168b5fce2d26e480c4b8b48166edcc22e42de)
 
 ## Anwendungsfalldiagramm
-
 ![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/SoupIt-Anwendungsfalldiagramm.png)
+
+## Anwendungsfallbeschreibungen
+Die Anwendungsfallbeschreibungen sind [hier](Anwendungsfälle) zu finden.
