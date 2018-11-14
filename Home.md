@@ -10,6 +10,7 @@ FK 14: Evelyn, Amadeus, Sarah
 2. [Prototyp](#Prototyp)
 3. [Anwendungsfalldiagramm](#Anwendungsfalldiagramm)
 4. [Anwendungsfallbeschreibungen](#Anwendungsfallbeschreibungen)
+5. [Fachklassenmodell](#Fachklassenmodell)
 
 ---
 
@@ -37,3 +38,6 @@ Es gibt noch ein paar weitere geile Features:
 
 ## Anwendungsfallbeschreibungen
 Die Anwendungsfallbeschreibungen sind [hier](Anwendungsfälle) zu finden.
+
+## Fachklassenmodell
+![Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/SoupIT_Fachklassenmodell_2.png)
