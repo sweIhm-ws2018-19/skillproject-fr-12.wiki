@@ -31,10 +31,10 @@ Als Vision stellen wir uns die Benutzung dieser Anwendung in verschiedensten Leb
 [Prototyp bei getstoryline](https://getstoryline.com/shared/projects/c54168b5fce2d26e480c4b8b48166edcc22e42de)
 
 ## Anwendungsfalldiagramm
-![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/SoupIt-Anwendungsfalldiagramm.png)
+![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/Anwendungsfalldiagramm.png)
 
 ## Anwendungsfallbeschreibungen
 Die Anwendungsfallbeschreibungen sind [hier](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/AWF%20Beschreibungen.pdf) als PDF zu finden.
 
 ## Fachklassenmodell
-![Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/SoupIT_Fachklassenmodell_2.1.png)
+![Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/Fachklassenmodell_2.1.png)
