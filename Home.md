@@ -19,23 +19,6 @@ Soup-IT ist eine Anwendung, die den Nutzer bei der Zubereitung von Suppen unters
 Eine Rezeptzubereitung ohne Zutaten vorzuschlagen ist nicht vorgesehen! Auch soll es dem Nutzer möglich sein, Zutaten gegen die er allergisch ist auszuschließen. Nach der Wahl eines Rezeptes sollen alle Benötigten Zutaten mit Menge ausgegeben werden, sodass sich der Nutzer diese zurechtlegen kann. Sollte dem Nutzer für das gewählte Rezept eine Zutat fehlen, so soll es möglich sein das Rezept zu wechseln, oder die Fehlende Zutat zur Alexa Einkaufsliste hinzuzufügen. Der Nutzer soll den Ausgabe Fluss der Rezeptzubereitung selbst mit „weiter“ und „zurück“ Steuern können.
 
 
-#### Notes:
-Das ist Soup-IT.  
-Hier kann man Suppen kochen.  
-Sag einfach deine Zutaten.  
-Dann werden dir passende Rezepte vorgeschlagen.  
-Die Anleitung wird Schritt für Schritt vorgelesen.  
-  
-Es gibt noch ein paar weitere geile Features:
-- Fehlende Zutaten zu Einkaufsliste hinzufügen
-- den Kochvorgang unterbrechen und später fortsetzen
-- Zutaten ausschließen
-
-#### Entwurf 1:
-Du hast mal wieder Lust auf eine richtig gute Suppe? Du hast noch Gemüse in deinem Kühlschrank und weißt nicht genau für was 
-
-
-
 ## Prototyp
 [Prototyp bei getstoryline](https://getstoryline.com/shared/projects/c54168b5fce2d26e480c4b8b48166edcc22e42de)
 
