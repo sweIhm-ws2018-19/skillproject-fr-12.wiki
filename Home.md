@@ -32,4 +32,4 @@ Der Nutzer soll den Ausgabe Fluss der Rezeptzubereitung selbst mit „weiter“ 
 Die Anwendungsfallbeschreibungen sind [hier](Anwendungsfälle) zu finden.
 
 ## Fachklassenmodell
-![Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/SoupIT_Fachklassenmodell_2.png)
+![Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/SoupIT_Fachklassenmodell_2.1.png)
