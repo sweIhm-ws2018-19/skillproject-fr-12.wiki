@@ -18,6 +18,7 @@ FK 14: Evelyn, Amadeus, Sarah
 
 //Systemidee ausformulieren
 
+#### Notes:
 Das ist Soup-IT.  
 Hier kann man Suppen kochen.  
 Sag einfach deine Zutaten.  
@@ -28,6 +29,10 @@ Es gibt noch ein paar weitere geile Features:
 - Fehlende Zutaten zu Einkaufsliste hinzufügen
 - den Kochvorgang unterbrechen und später fortsetzen
 - Zutaten ausschließen
+
+#### Entwurf 1:
+Du hast mal wieder Lust auf eine richtig gute Suppe? Du hast noch Gemüse in deinem Kühlschrank und weißt nicht genau für was 
+
 
 
 ## Prototyp
