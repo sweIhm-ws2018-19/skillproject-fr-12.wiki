@@ -2,7 +2,7 @@
    a) [[Systemidee| Home#Systemidee]]  
    b) [[Prototyp| Home#Prototyp]]  
    c) [[Anwendungsfall-diagramm| Home#Anwendungsfalldiagramm]]  
-   d) [[Anwendungsfälle]]  
+   d) [[Anwendungsfälle | https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/AWF%20Beschreibungen.pdf]]  
    e) [[Fachklassenmodell | Home#Fachklassenmodell]]  
    f) [[Doku]]
 2. [[Aufgabenblätter]]  
