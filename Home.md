@@ -6,7 +6,7 @@ FK 14: Evelyn, Amadeus, Sarah
 ---
 
 ## Sprints:
-- [Sprint 1](#Sprint-1)
+- [[Sprint 1]]
 
 ---
 
