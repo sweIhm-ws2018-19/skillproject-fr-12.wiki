@@ -3,5 +3,5 @@
 ## Sprint-Ziel:
 //ziel
 
-**User Stories:**  
-- Begrüßung
+## User Stories:
+Begrüßung:
