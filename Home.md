@@ -5,6 +5,11 @@ FK 14: Evelyn, Amadeus, Sarah
 
 ---
 
+## Sprints:
+- [Sprint 1](#Sprint-1)
+
+---
+
 ## Inhalt:
 1. [Systemidee](#Systemidee)
 2. [Prototyp](#Prototyp)
