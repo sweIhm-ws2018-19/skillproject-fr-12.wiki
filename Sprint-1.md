@@ -24,3 +24,6 @@ Der Nutzer kann aus vorgeschlagenen Rezepten eines auswählen, oder nach weitere
 - vereinfachte Version ohne sinnvolle Vorschläge
 - Nutzer werden Rezepte vorgeschlagen
 - Nutzer kann ein Rezept auswählen, oder weitere Vorschläge anfordern
+
+## UML Diagramme
+[Hier geht's zu den UML Diagrammen.](UML Diagramme)
