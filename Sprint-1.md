@@ -26,5 +26,4 @@ Der Nutzer kann aus vorgeschlagenen Rezepten eines auswählen, oder nach weitere
 - Nutzer kann ein Rezept auswählen, oder weitere Vorschläge anfordern
 
 ## UML Diagramme
-[[Hier geht's zu den UML Diagrammen. | UML Diagramme]]  
-[[UML Diagramme]]
+[[Hier geht's zu den UML Diagrammen. | UML Diagramme]]
