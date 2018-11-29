@@ -1,6 +1,13 @@
-![HelpIntentHandler](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/sprint1/UML/Sprint%201/HelpIntentHandler.png)
+# UML Diagramme zu Sprint 1
+## Sequenzdiagramme Handleraufrufe
+Die Diagramme stellen den Aufruf der Handler da, zu Vereinfachung wurde die Erzeugung der Handler, welche die Anfrage nicht bearbeiten können nicht beachtet. Auch werden die Aufrufe der Hilfsklassen nicht dargestellt, diese sind dem Klassendiagramm 
+unten zu entnehmen.
+
 ![LaunchRequest](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/sprint1/UML/Sprint%201/LaunchRequest.png)
+![HelpIntentHandler](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/sprint1/UML/Sprint%201/HelpIntentHandler.png)
 ![ZutatenAuswahlHandler](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/sprint1/UML/Sprint%201/ZutatenAuswahlHandler.png)
 ![RezeptAuswahlHandler](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/sprint1/UML/Sprint%201/RezeptAuswahlHandler.png)
 
+
+## Klassendiagramm der Hilfsklassen
 ![Klassendiagramm Hilfsklassen](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/sprint1/UML/Sprint%201/Hilfsklassen.png)
