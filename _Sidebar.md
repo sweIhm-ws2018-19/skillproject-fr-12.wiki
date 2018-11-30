@@ -6,7 +6,7 @@
    e) [[Fachklassenmodell | Home#Fachklassenmodell]]  
    f) [[Doku]]  
    g) [[Sprint 1]]  
-   g) [[Sprint 2]]
+   h) [[Sprint 2]]
 2. [[Aufgabenblätter]]  
    a) [[Übungsblatt 1]]  
    b) [[Übungsblatt 2]]
