@@ -16,7 +16,7 @@ FK 14: Evelyn, Amadeus, Sarah
 3. [Anwendungsfalldiagramm](#Anwendungsfalldiagramm)
 4. [Anwendungsfallbeschreibungen](#Anwendungsfallbeschreibungen)
 5. [Fachklassenmodell](#Fachklassenmodell)
-6. [Alexa Befehle](#Alexa-Befehle)
+6. [Alexa Befehle](#Alexa Befehle)
 
 ---
 
