@@ -1,9 +1,9 @@
 Übersicht
 
-**Zutaten auswählen:**
-Die Zutat ist {Zutat}
-Meine Zutat ist {Zutat}
-Meine Zutaten sind {Zutat} //bis zu 5 Zutaten
+**Zutaten auswählen:**  
+Die Zutat ist {Zutat}  
+Meine Zutat ist {Zutat}  
+Meine Zutaten sind {Zutat} //bis zu 5 Zutaten  
 
 **Rezepte Auswählen:**
 Ich möchte eine {Suppe} kochen
