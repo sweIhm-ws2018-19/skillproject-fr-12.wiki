@@ -5,7 +5,7 @@
    d) [[Anwendungsfälle | https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/AWF%20Beschreibungen.pdf]]  
    e) [[Fachklassenmodell | Home#Fachklassenmodell]]  
    f) [[Doku]]  
-   g)  [[Alexa Befehle]]
+   g) [[Alexa Befehle]]
    h) [[Sprint 1]]  
    i) [[Sprint 2]]
 2. [[Aufgabenblätter]]  
