@@ -41,7 +41,7 @@ Ausgeschlossene Zutaten
 Wie lauten meine ausgeschlossenen Zutaten  
 
 **Zutaten aus der Liste der ausgeschlossenen Zutaten entfernen:**  
-{Zutat} wieder verwenden //bis zu 5 Zutaten  
-Ich möchte {Zutat} wieder verwenden können //bis zu 5 Zutaten  
-Ich möchte {Zutat} wieder verwenden //bis zu 5 Zutaten  
+{Zutat} wiederverwenden //bis zu 5 Zutaten  
+Ich möchte {Zutat} wiederverwenden können //bis zu 5 Zutaten  
+Ich möchte {Zutat} wiederverwenden //bis zu 5 Zutaten  
 {Zutat} wieder aufnehmen //bis zu 5 Zutaten  
