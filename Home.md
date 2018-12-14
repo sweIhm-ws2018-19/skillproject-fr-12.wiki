@@ -16,7 +16,7 @@ FK 14: Evelyn, Amadeus, Sarah
 3. [Anwendungsfalldiagramm](#Anwendungsfalldiagramm)
 4. [Anwendungsfallbeschreibungen](#Anwendungsfallbeschreibungen)
 5. [Fachklassenmodell](#Fachklassenmodell)
-6. [Sprint 2 Fachklassenmodell]
+6. [Sprint 2 Fachklassenmodell](#Sprint2Fachklassenmodell)
 ---
 
 ## Systemidee
@@ -43,3 +43,6 @@ Die Anwendungsfallbeschreibungen sind [hier](https://github.com/sweIhm-ws2018-19
 
 ## Fachklassenmodell
 ![Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%200/Fachklassenmodell.png)
+
+## Sprint 2 Fachklassenmodell
+![Sprint2Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%202/UML%20Klassendiagramm%20Sprint%202.png)
