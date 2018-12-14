@@ -32,3 +32,5 @@ Des weiteren wird in diesem Sprint die komplette Rezeptverwaltung (Datenbank) ko
 
 ## UML Diagramme
 [[Hier geht's zu den UML Diagrammen. | UML Diagramme]]
+
+[Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/wiki#sprint-2-fachklassenmodell)
