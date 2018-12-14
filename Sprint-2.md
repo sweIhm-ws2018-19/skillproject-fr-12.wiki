@@ -25,18 +25,9 @@ Des weiteren wird in diesem Sprint die komplette Rezeptverwaltung (Datenbank) ko
 - passene Mengenangaben
 - einzelne Schritte des Rezeptes werden vorgelesen
 
-**Rezept abschließen:**
-- User kann Kochvorgang des aktuellen Rezeptes abschließen
-- anschließend kann entweder Skill beendet werden, oder ein neues Rezept gestartet werden
-
 **Zutaten ausschließen:**
 - User kann Zutaten nennen
 - Zutaten werden für die Auswahl der Rezepte ausgeschlossen
-
-**Formulierung m/w und Einzahl/Mehrzahl:**
-- grammatikalisch korrekte Ausgabe von Zutaten
-- m/w wird bei der Ausgabe von Zutaten berücksichtigt
-- Einzahl/Mehrzahl wird bei der Ausgabe von Zutaten berücksichtig
 
 
 ## UML Diagramme
