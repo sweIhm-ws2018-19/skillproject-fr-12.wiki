@@ -16,7 +16,7 @@ FK 14: Evelyn, Amadeus, Sarah
 3. [Anwendungsfalldiagramm](#Anwendungsfalldiagramm)
 4. [Anwendungsfallbeschreibungen](#Anwendungsfallbeschreibungen)
 5. [Fachklassenmodell](#Fachklassenmodell)
-6. [Sprint 2 Fachklassenmodell](#Sprint2Fachklassenmodell)
+6. [Sprint 2 Fachklassenmodell](#sprint-2-fachklassenmodell)
 ---
 
 ## Systemidee
