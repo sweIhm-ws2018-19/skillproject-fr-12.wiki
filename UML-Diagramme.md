@@ -18,3 +18,6 @@ Außerdem gibt es noch einen SessionAttriubteService welcher von allen Handlern 
 
 ## Sequenzdiagramm
 ![ZutatenAuswahlHandler](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%202/ZutatenAuswahlHandler.png)
+
+## Fachklassenmodell
+![Sprint2Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%202/UML%20Klassendiagramm%20Sprint%202.png)
