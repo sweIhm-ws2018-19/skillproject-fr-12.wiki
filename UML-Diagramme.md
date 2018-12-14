@@ -10,3 +10,7 @@ Die Diagramme stellen den Aufruf der Handler dar. Zur Vereinfachung wurde die Er
 
 ## Klassendiagramm der Hilfsklassen
 ![Klassendiagramm Hilfsklassen](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%201/Hilfsklassen.png)
+
+# UML Diagramme zu Sprint 2
+## Klassendiagramm der Hilfsklassen
+![Klassendiagramm Hilfsklassen](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%202/Hilfsklassen.png)
