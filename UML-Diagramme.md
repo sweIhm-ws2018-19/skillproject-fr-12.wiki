@@ -15,3 +15,6 @@ Die Diagramme stellen den Aufruf der Handler dar. Zur Vereinfachung wurde die Er
 ## Klassendiagramm der Hilfsklassen
 ![Klassendiagramm Hilfsklassen](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%202/Hilfsklassen.png)
 Außerdem gibt es noch einen SessionAttriubteService welcher von allen Handlern genutzt wird, um den letzten ausgeführten Intent in der Session zwischenzuspeichern. (Wurde zur Vereinfachung nicht im Diagramm berücksichtigt.)
+
+## Sequenzdiagramm
+![ZutatenAuswahlHandler](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%202/ZutatenAuswahlHandler.png)
