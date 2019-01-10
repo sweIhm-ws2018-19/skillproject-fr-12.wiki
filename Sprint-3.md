@@ -17,7 +17,7 @@
 **Rezept Suche Anpassen:**
 - Der User kann sich bei der Rezeptauswahl weitere Rezepte vorschlagen lassen
 
-**Rezept Wechseln*
+**Rezept Wechseln**
 - Auswahlmöglichkeiten für den User, nachdem ihm die benötigten Zutaten genannt wurden
 - Der User werden anschließend weitere Rezepte vorgeschlagen, mit den Zutaten, die er zuvor gennant hatte
 - Falls er sich umentschieden hat kann er auch neue Zutaten nennen
