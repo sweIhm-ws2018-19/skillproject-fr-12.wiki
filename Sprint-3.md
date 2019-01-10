@@ -32,7 +32,7 @@
 - Die einzelnen Brüche werden abhängig vom Geschlecht der Einheit und Zutat mit dem passenden Bindewort versehen
 
 **DynamoDB**
-- Verwendung von DynamoDB in den einzelnen User Stories
+- Möglichkeit zur verwendung von DynamoDB in den einzelnen User Stories
 
 ## UML Diagramme
 [[Hier geht's zu den UML Diagrammen. | UML Diagramme]]
