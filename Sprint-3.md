@@ -34,5 +34,15 @@
 **DynamoDB**
 - Möglichkeit zur verwendung von DynamoDB in den einzelnen User Stories
 
+**Last intent Handling**
+- Überprüfen
+- Fehler/reduzieren eliminieren
+- Regeln def. Priorität der einzelnen Intents
+
+**Rezept abschließen**
+- Äußerung enthält eine eindeutige Anweisung
+- Variierende Antwort möglichkeiten implementieren
+- Zustand "kein Rezept ausgewählt" über DynamoDB herstellen
+
 ## UML Diagramme
 [[Hier geht's zu den UML Diagrammen. | UML Diagramme]]
