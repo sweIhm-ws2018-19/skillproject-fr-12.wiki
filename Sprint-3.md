@@ -1,7 +1,8 @@
 [Milestone zu Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/milestone/5)
 
 ## Sprint-Ziel:
-Ziel dieses Sprintes ist es, die noch zu implementierenden User Storages fertig zu stellen, die Grammatik anzupassen und einzelne Fehler zu beheben, um das Projekt bestmöglich abzuschließen. Weitere Umsetzungen sind die Möglichkeit sich einzelne Textpassagen des ausgewählten Rezeptes ausgeben zu lassen und diese über die Befehle "weiter" und "zurück" auszuführen. Desweiteren ist es nun möglich, das Rezept bei unzureichenden Zutaten, zu wechseln, sich weitere Rezepte vorzuschlagen zu lassen, unabgeschlossene Rezepte nach dem Verlassen wieder fort zu setzten und das Rezept abzuschließen. 
+Ziel dieses Sprintes ist es, die noch zu implementierenden User Stories fertig zu stellen, die Grammatik anzupassen und einzelne Fehler zu beheben, um das Projekt bestmöglich abzuschließen. Weitere Umsetzungen sind die Möglichkeit sich einzelne Textpassagen des ausgewählten Rezeptes ausgeben zu lassen und diese über die Befehle "weiter" und "zurück" auszuführen.
+Es soll möglich sein, das Rezept bei unzureichenden Zutaten zu wechseln, sich weitere Rezepte vorzuschlagen zu lassen, unabgeschlossene Rezepte nach dem Verlassen wieder fort zusetzten und das Rezept abzuschließen. 
 
 ## User Stories:
 **Ausgabefluss steuern:**  
