@@ -4,9 +4,34 @@
 //sprint ziel
 
 ## User Stories:
-**User story:**  
-- tasks
-- ...
+**Ausgabefluss steuern:**  
+- Äußerung enthält eine eindeutige Anweisung
+- Schritte der Zubereitung werden der Reihe nach vorgelesen
+- Der nächste Schritt wird durch den Befehl "weiter" vorgelesen
+- Der vorherige Schritt wird durch den Befehl "zurück" vorgelesen
+
+**Rezept wiederaufnehmen:**
+- Offene Rezepte werden nach dem start automatisch fortgesetzt
+- Fortsetzen des Rezeptes an der gespeicherten Stelle
+
+**Rezept Suche Anpassen:**
+- Der User kann sich bei der Rezeptauswahl weitere Rezepte vorschlagen lassen
+
+**Rezept Wechseln*
+- Auswahlmöglichkeiten für den User, nachdem ihm die benötigten Zutaten genannt wurden
+- Der User werden anschließend weitere Rezepte vorgeschlagen, mit den Zutaten, die er zuvor gennant hatte
+- Falls er sich umentschieden hat kann er auch neue Zutaten nennen
+
+**Formulierung m/w und Einzahl/Mehrzahl**
+- Das geschlecht der einzelnen Zutaten und Einheiten wurde in einem json gespeichert
+- Die Zutaten wurden mit Einzahl und Mehrzahl abgespeichert
+
+**Mengenangabe korrekt formatieren**
+- Die Mengenangaben werden bei Zahlen kleiner eins gerundet
+- Die Mengenangaben werden anschließend in vorm von text umgewandelt und als Brüche ausgegeben
+- Die einzelnen Brüche werden abhängig vom Geschlecht der Einheit und Zutat mit dem passenden Bindewort versehen
+
+
 
 ## UML Diagramme
 [[Hier geht's zu den UML Diagrammen. | UML Diagramme]]
