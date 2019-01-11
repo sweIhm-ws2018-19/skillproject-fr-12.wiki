@@ -21,3 +21,7 @@ Außerdem gibt es noch einen SessionAttriubteService welcher von allen Handlern 
 
 ## Fachklassenmodell
 ![Sprint2Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%202/UML%20Klassendiagramm%20Sprint%202.png)
+
+# UML Diagramme zu Sprint 3
+## Fachklassenmodell
+![Sprint2Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-12/blob/master/UML/Sprint%203/UML%20Klassendiagramm%20Sprint%203.png)
